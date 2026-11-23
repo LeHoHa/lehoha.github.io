@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="thoikhoabieu/icon.png">
+<title>LeHoHa</title>
+<meta name="description" content="LeHoHa – studio nhỏ làm app gọn gàng, dễ dùng và tôn trọng quyền riêng tư.">
+<style>
+  :root {
+    --primary: #2453A6;
+    --ink: #0F172A;
+    --text: #334155;
+    --muted: #64748B;
+    --line: #E2E8F0;
+    --soft: #F0F7FF;
+    --bg: #F8FAFC;
+    --card: #FFFFFF;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --primary: #8DB4F5;
+      --ink: #F1F5F9;
+      --text: #CBD5E1;
+      --muted: #94A3B8;
+      --line: #1E293B;
+      --soft: #12223D;
+      --bg: #0B1220;
+      --card: #111A2B;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 48px; }
+  .lang { display: flex; gap: 8px; margin-bottom: 24px; }
+  .lang a {
+    padding: 6px 14px; border-radius: 999px; border: 1px solid var(--line);
+    color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600;
+  }
+  .lang a:hover { color: var(--primary); border-color: var(--primary); }
+  article {
+    background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+    padding: 28px 22px; margin-bottom: 24px;
+  }
+  h1 { color: var(--ink); font-size: 26px; line-height: 1.3; margin: 0 0 4px; letter-spacing: -0.4px; }
+  h2 { color: var(--ink); font-size: 18px; margin: 28px 0 8px; }
+  .date { color: var(--muted); font-size: 14px; margin: 0 0 20px; }
+  .summary {
+    background: var(--soft); border-radius: 14px; padding: 14px 16px; margin: 0 0 8px;
+    color: var(--ink); font-weight: 500;
+  }
+  ul { padding-left: 22px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  a { color: var(--primary); }
+  footer { text-align: center; color: var(--muted); font-size: 13px; }
+  .hero { padding: 8px 0 20px; }
+  .brand { font-size: 34px; font-weight: 800; letter-spacing: -0.8px; color: var(--ink); margin: 0; }
+  .tag { color: var(--muted); margin: 6px 0 0; font-size: 16px; }
+  .app { display: flex; gap: 16px; align-items: center; }
+  .app img { width: 72px; height: 72px; border-radius: 18px; flex: none;
+    box-shadow: 0 6px 16px rgba(36, 83, 166, 0.18); }
+  .app h2 { margin: 0 0 2px; }
+  .app p { margin: 0; }
+  .soon { display: inline-block; margin-top: 8px; padding: 3px 10px; border-radius: 999px;
+    background: var(--soft); color: var(--primary); font-size: 13px; font-weight: 600; }
+  .links { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 18px; }
+  .links a { padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line);
+    color: var(--primary); text-decoration: none; font-size: 14px; font-weight: 600; }
+  .links a:hover { border-color: var(--primary); }
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <p class="brand">LeHoHa</p>
+    <p class="tag">Studio nhỏ làm app gọn gàng, dễ dùng và tôn trọng quyền riêng tư.<br>
+      A small studio making simple, friendly, privacy-first apps.</p>
+  </header>
+
+  <article>
+    <div class="app">
+      <img src="thoikhoabieu/icon.png" alt="Biểu tượng app Thời Khoá Biểu">
+      <div>
+        <h2>Thời Khoá Biểu</h2>
+        <p>Xếp thời khoá biểu và ghi việc cần làm cho học sinh. Không tài khoản, không quảng cáo,
+          dữ liệu chỉ nằm trên máy của bạn.</p>
+        <span class="soon">Sắp có trên App Store &amp; Google Play</span>
+      </div>
+    </div>
+    <div class="links">
+      <a href="thoikhoabieu/support.html">Hỗ trợ</a>
+      <a href="thoikhoabieu/privacy.html">Chính sách quyền riêng tư</a>
+    </div>
+  </article>
+
+  <p style="text-align:center">Liên hệ: <a href="mailto:lehoha.support@gmail.com">lehoha.support@gmail.com</a></p>
+  <footer>© 2026 LeHoHa</footer>
+</main>
+</body>
+</html>

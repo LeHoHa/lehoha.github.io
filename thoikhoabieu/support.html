@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="icon.png">
+<title>Hỗ trợ · Thời Khoá Biểu</title>
+<meta name="description" content="Hỗ trợ và câu hỏi thường gặp của ứng dụng Thời Khoá Biểu. Support and FAQ for the Thời Khoá Biểu app.">
+<style>
+  :root {
+    --primary: #2453A6;
+    --ink: #0F172A;
+    --text: #334155;
+    --muted: #64748B;
+    --line: #E2E8F0;
+    --soft: #F0F7FF;
+    --bg: #F8FAFC;
+    --card: #FFFFFF;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --primary: #8DB4F5;
+      --ink: #F1F5F9;
+      --text: #CBD5E1;
+      --muted: #94A3B8;
+      --line: #1E293B;
+      --soft: #12223D;
+      --bg: #0B1220;
+      --card: #111A2B;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 48px; }
+  .lang { display: flex; gap: 8px; margin-bottom: 24px; }
+  .lang a {
+    padding: 6px 14px; border-radius: 999px; border: 1px solid var(--line);
+    color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600;
+  }
+  .lang a:hover { color: var(--primary); border-color: var(--primary); }
+  article {
+    background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+    padding: 28px 22px; margin-bottom: 24px;
+  }
+  h1 { color: var(--ink); font-size: 26px; line-height: 1.3; margin: 0 0 4px; letter-spacing: -0.4px; }
+  h2 { color: var(--ink); font-size: 18px; margin: 28px 0 8px; }
+  h3 { color: var(--ink); font-size: 16px; margin: 20px 0 4px; }
+  .contact { display: inline-block; margin-top: 4px; padding: 10px 18px; border-radius: 999px;
+    background: var(--primary); color: #fff; text-decoration: none; font-weight: 600; }
+  @media (prefers-color-scheme: dark) { .contact { color: #0B1220; } }
+  .date { color: var(--muted); font-size: 14px; margin: 0 0 20px; }
+  .summary {
+    background: var(--soft); border-radius: 14px; padding: 14px 16px; margin: 0 0 8px;
+    color: var(--ink); font-weight: 500;
+  }
+  ul { padding-left: 22px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  a { color: var(--primary); }
+  footer { text-align: center; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <nav class="lang"><a href="#vi">Tiếng Việt</a><a href="#en">English</a></nav>
+
+  <article id="vi" lang="vi">
+    <h1>Hỗ trợ</h1>
+    <p class="date">Ứng dụng Thời Khoá Biểu</p>
+
+    <p class="summary">Gặp khó khăn hay có góp ý? Xem nhanh các câu hỏi bên dưới, hoặc gửi email cho
+      chúng tôi, mình sẽ trả lời sớm nhất có thể.</p>
+
+    <p><a class="contact" href="mailto:lehoha.support@gmail.com?subject=Hỗ trợ Thời Khoá Biểu">Gửi email hỗ trợ</a></p>
+
+    <h2>Câu hỏi thường gặp</h2>
+
+    <h3>Làm sao chép thời khoá biểu của bạn cùng lớp?</h3>
+    <p>Ở màn Thời khoá biểu, bấm nút mã QR ở góc trên, chọn "Quét mã bạn bè" rồi đưa mã của bạn vào
+      khung. Nếu bạn gửi ảnh mã qua Zalo hay tin nhắn, bấm "Chọn ảnh QR từ máy".</p>
+
+    <h3>Đổi điện thoại thì dữ liệu có mất không?</h3>
+    <p>Dữ liệu chỉ nằm trên máy của bạn, không lưu trên máy chủ nào. Khi đổi máy, bạn có thể khôi phục
+      từ bản sao lưu iCloud / Google của điện thoại, hoặc tạo mã QR ở máy cũ rồi quét bằng máy mới để
+      chép thời khoá biểu (mã QR không chứa việc cần làm).</p>
+
+    <h3>Sao mình không nhận được nhắc lịch buổi tối?</h3>
+    <ul>
+      <li>Kiểm tra Cài đặt trong app → Nhắc nhở đã bật và giờ nhắc đúng.</li>
+      <li>Kiểm tra app được phép gửi thông báo trong Cài đặt của điện thoại.</li>
+      <li>Trên Android, nên tắt chế độ tiết kiệm pin cho app để thông báo không bị chặn.</li>
+      <li>Mở app ít nhất vài ngày một lần để lịch nhắc luôn được cập nhật.</li>
+    </ul>
+
+    <h3>Camera không quét được mã?</h3>
+    <p>Hãy cho app quyền dùng camera trong Cài đặt của điện thoại. Nếu vẫn không được, bạn có thể lưu
+      ảnh mã rồi bấm "Chọn ảnh QR từ máy".</p>
+
+    <h3>Làm sao xoá dữ liệu?</h3>
+    <p>Xoá từng việc, từng môn, từng tiết ngay trong app. Xoá app là xoá toàn bộ dữ liệu trên máy.</p>
+
+    <h3>App có mất phí hay có quảng cáo không?</h3>
+    <p>Không. App miễn phí, không có quảng cáo và không cần tài khoản.</p>
+
+    <h2>Liên hệ</h2>
+    <p>Email: <a href="mailto:lehoha.support@gmail.com">lehoha.support@gmail.com</a><br>
+      Khi báo lỗi, bạn ghi giúp tên máy, phiên bản hệ điều hành và các bước gặp lỗi nha.</p>
+    <p>Xem thêm: <a href="privacy.html">Chính sách quyền riêng tư</a></p>
+  </article>
+
+  <article id="en" lang="en">
+    <h1>Support</h1>
+    <p class="date">Thời Khoá Biểu app</p>
+
+    <p class="summary">Need help or have feedback? Check the questions below or email us and we will
+      get back to you as soon as we can.</p>
+
+    <p><a class="contact" href="mailto:lehoha.support@gmail.com?subject=Thoi Khoa Bieu support">Email support</a></p>
+
+    <h2>Frequently asked questions</h2>
+
+    <h3>How do I copy a classmate's timetable?</h3>
+    <p>On the Timetable screen, tap the QR button at the top, choose "Quét mã bạn bè" (Scan a friend's
+      code) and point the camera at their code. If they sent the code as a picture, tap "Chọn ảnh QR từ
+      máy" (Pick a QR image).</p>
+
+    <h3>Will I lose my data when I change phones?</h3>
+    <p>Your data stays on your phone and is never stored on a server. When you switch phones, restore
+      it from your iCloud / Google device backup, or create a QR code on the old phone and scan it with
+      the new one to copy your timetable (QR codes don't include to-dos).</p>
+
+    <h3>Why don't I get the evening reminder?</h3>
+    <ul>
+      <li>Check that reminders are on in the app's Settings and the time is correct.</li>
+      <li>Check that notifications are allowed for the app in your phone's settings.</li>
+      <li>On Android, turn off battery optimisation for the app so notifications aren't blocked.</li>
+      <li>Open the app every few days so upcoming reminders stay scheduled.</li>
+    </ul>
+
+    <h3>The camera won't scan a code</h3>
+    <p>Allow camera access for the app in your phone's settings. You can also save the code as a
+      picture and use "Chọn ảnh QR từ máy".</p>
+
+    <h3>How do I delete my data?</h3>
+    <p>Delete individual to-dos, subjects or periods in the app. Deleting the app removes all of its
+      data from your phone.</p>
+
+    <h3>Is the app free? Are there ads?</h3>
+    <p>Yes, it's free, with no ads and no account required.</p>
+
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:lehoha.support@gmail.com">lehoha.support@gmail.com</a><br>
+      When reporting a bug, please include your phone model, OS version and the steps to reproduce it.</p>
+    <p>See also: <a href="privacy.html">Privacy Policy</a></p>
+  </article>
+
+  <footer>© 2026 <a href="/">LeHoHa</a> · Thời Khoá Biểu</footer>
+</main>
+</body>
+</html>
