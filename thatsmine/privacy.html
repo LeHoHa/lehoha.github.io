@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="icon.png">
+<title>Chính sách quyền riêng tư · Của Tui!</title>
+<meta name="description" content="Chính sách quyền riêng tư của game Của Tui! Privacy policy of the That’s Mine! game.">
+<style>
+  :root {
+    --primary: #2456E6; --red: #D9362C; --ink: #22263C; --text: #3C4159; --muted: #5D637C;
+    --line: #D9E0F5; --soft: #FFF6D6; --soft-ink: #22263C; --bg: #FFFFFF; --card: #FFFFFF;
+    --grid: rgba(76, 111, 224, .13); --button-ink: #FFFFFF; --mark: #FFDF5C;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --primary: #93B8FF; --red: #FF9C90; --ink: #F3F1EA; --text: #D3D6E4; --muted: #B4B9CF;
+      --line: #343A56; --soft: #2C2F48; --soft-ink: #F3F1EA; --bg: #171A2B; --card: #1D2136;
+      --grid: rgba(169, 184, 255, .09); --button-ink: #171A2B; --mark: #FFDF5C;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; color: var(--text); background-color: var(--bg);
+    background-image: linear-gradient(var(--grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 24px 24px;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 48px; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
+  .top img { width: 56px; height: 56px; border-radius: 13px; display: block; }
+  .lang { display: flex; gap: 8px; }
+  .lang a {
+    padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--card);
+    color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600;
+  }
+  .lang a:hover { color: var(--primary); border-color: var(--primary); }
+  article {
+    background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+    padding: 28px 22px; margin-bottom: 24px;
+  }
+  h1 { color: var(--ink); font-size: 26px; line-height: 1.3; margin: 0 0 4px; text-wrap: balance; }
+  h2 { color: var(--ink); font-size: 18px; line-height: 1.4; margin: 28px 0 8px; }
+  h3 { color: var(--ink); font-size: 16px; line-height: 1.45; margin: 22px 0 4px; }
+  p { margin: 8px 0; }
+  .date { color: var(--muted); font-size: 14px; margin: 0 0 20px; }
+  .summary {
+    background: var(--soft); border-radius: 14px; padding: 14px 16px; margin: 0 0 8px;
+    color: var(--soft-ink); font-weight: 500;
+  }
+  .contact {
+    display: inline-block; margin: 8px 0 4px; padding: 11px 20px; border-radius: 999px;
+    background: var(--primary); color: var(--button-ink); text-decoration: none; font-weight: 600;
+  }
+  /* Tên game có dấu "!" nên phải tách khỏi câu: một nhát cọ vuốt qua sau chữ. */
+  .name {
+    position: relative; isolation: isolate; white-space: nowrap;
+    color: #22263C; font-weight: 700; padding: 0 .65em 0 .25em;
+  }
+  .name::before {
+    content: ""; position: absolute; z-index: -1; inset: -.2em -.14em -.24em -.12em; background: var(--mark);
+    -webkit-mask: var(--brush) center / 100% 100% no-repeat; mask: var(--brush) center / 100% 100% no-repeat;
+    --brush: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60' preserveAspectRatio='none'%3E%3Cmask id='m'%3E%3Cpath fill='%23fff' d='M3 34.0L7 18.3Q7 18.3 12 16.6Q17 14.9 22 13.1Q28 11.2 33 11.0Q38 10.7 43 11.1Q48 11.6 53 11.0Q58 10.5 64 10.4Q69 10.4 74 10.9Q79 11.5 84 11.7Q89 11.9 95 11.5Q100 11.0 105 10.4Q110 9.7 115 9.9Q120 10.1 125 9.6Q131 9.1 136 8.7Q141 8.3 146 8.5Q151 8.6 156 8.4Q162 8.3 167 7.9L172 7.6L194 7.6L191 9.9L174 12.2L188 12.2L185 14.5L178 16.8L197 16.8L194 19.0L176 21.4L192 21.4L189 23.6L173 26.0L182 26.0L179 28.2L172 30.6L197 30.6L194 32.8L174 35.2L197 35.1L194 37.4L174 39.8L188 39.7L185 42.0L177 44.4L189 44.3L186 46.6L173 49.0Q172 49.0 167 49.2Q162 49.5 156 50.0Q151 50.4 146 50.3Q141 50.2 136 50.2Q131 50.2 125 50.2Q120 50.2 115 50.3Q110 50.5 105 51.2Q100 51.9 95 52.4Q89 52.9 84 52.0Q79 51.2 74 52.0Q69 52.8 64 52.4Q58 51.9 53 52.4Q48 52.9 43 52.6Q38 52.3 33 52.4Q28 52.4 22 50.9Q17 49.4 12 47.3L7 45.2Z'/%3E%3Cpath fill='%23ddd' d='M64 46.3L178 41.8V42.9ZM80 36.9L180 32.5V33.3ZM66 48.1L180 43.5V44.5ZM87 18.0L180 13.5V14.8ZM67 22.5L180 17.8V19.2ZM108 29.4L176 25.5V27.1ZM111 25.4L181 21.6V22.7ZM75 37.3L175 33.2V34.1ZM65 41.7L177 37.5V38.3Z'/%3E%3Cpath fill='%23000' d='M172 42.7L199 40.6V42.2ZM174 33.3L190 32.0V33.2ZM174 44.3L188 43.1V44.5ZM174 14.5L188 13.0V14.9ZM174 18.8L188 17.4V19.4ZM170 26.7L190 24.7V27.2ZM175 22.5L189 21.2V22.8ZM169 34.0L199 31.8V33.2ZM171 38.2L190 36.7V37.9Z'/%3E%3C/mask%3E%3Crect width='200' height='60' mask='url(%23m)'/%3E%3C/svg%3E");
+  }
+  .o { color: var(--primary); } .x { color: var(--red); }
+  ul { padding-left: 22px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  a { color: var(--primary); }
+  footer { text-align: center; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <img src="icon.png" alt="Của Tui!">
+    <nav class="lang"><a href="#vi">Tiếng Việt</a><a href="#en" lang="en">English</a></nav>
+  </div>
+
+  <article id="vi" lang="vi">
+    <h1>Chính sách quyền riêng tư</h1>
+    <p class="date">Game <strong class="name">Của Tui!</strong> · Có hiệu lực từ 25/12/2026</p>
+
+    <p class="summary">Tóm gọn: game không có tài khoản, không thu thập và không gửi dữ liệu của bạn
+      cho chúng tôi. Tên người chơi, cài đặt và kỷ lục chỉ nằm trên máy của bạn.</p>
+
+    <h2>1. Về game</h2>
+    <p><strong class="name">Của Tui!</strong> là game tìm số cho hai người trên một điện thoại, do LeHoHa phát triển. Tên tiếng Anh
+      là <strong class="name">That’s Mine!</strong></p>
+    <p>Trong trang này, "chúng tôi" là LeHoHa, "bạn" là người chơi.</p>
+
+    <h2>2. Những gì được lưu trên máy</h2>
+    <p>Game lưu những thứ sau <strong>ngay trên máy của bạn</strong>:</p>
+    <ul>
+      <li>Tên hai người chơi, nếu bạn đổi tên. Bạn đặt biệt danh cũng được.</li>
+      <li>Cài đặt: ngôn ngữ, giấy bút, âm thanh, rung, chế độ, cỡ bảng, luật và lá bài đã chọn.</li>
+      <li>Kỷ lục chơi một mình.</li>
+      <li>Gói bài nào đã mua hoặc đã chơi thử.</li>
+      <li>Hướng dẫn nào đã xem, số ván đã chơi, ngày chơi đầu tiên và lần mời đánh giá gần nhất, để
+        game không hỏi đi hỏi lại.</li>
+    </ul>
+    <p>Chúng tôi không có máy chủ nào lưu những thứ này và không xem được chúng.</p>
+
+    <h2>3. Xoá dữ liệu</h2>
+    <p>Xoá game là xoá hết dữ liệu của game trên máy. Nếu máy có bật sao lưu (iCloud, Google), bản sao
+      lưu do Apple hoặc Google giữ theo cài đặt của bạn.</p>
+
+    <h2>4. Chia sẻ kết quả</h2>
+    <p>Hình kết quả có tên người chơi, tỷ số hoặc thời gian. Hình được vẽ ngay trên máy và chỉ được gửi
+      đi khi bạn bấm Chia sẻ rồi tự chọn nơi gửi.</p>
+    <p>Trên iPhone và iPad, nếu bạn chọn lưu hình vào thư viện, máy sẽ hỏi quyền <strong>thêm
+      ảnh</strong>. Game không xem được ảnh có sẵn của bạn. Ngoài ra, game không xin quyền dùng camera,
+      micro, vị trí, danh bạ hay thông báo.</p>
+
+    <h2>5. Mua lá bài</h2>
+    <p>Gói lá bài được bán qua App Store của Apple hoặc Google Play. Apple hoặc Google xử lý toàn bộ việc
+      thanh toán. Chúng tôi không thấy thẻ, tài khoản hay thông tin thanh toán của bạn.</p>
+    <p>Game chỉ hỏi cửa hàng giá bán và tài khoản này đã mua gói nào, rồi ghi kết quả trên máy. Khi trả
+      lời, máy có thể kết nối tới Apple hoặc Google, theo chính sách quyền riêng tư của họ:
+      <a href="https://www.apple.com/legal/privacy/">Apple</a>,
+      <a href="https://policies.google.com/privacy">Google</a>.</p>
+
+    <h2>6. Kết nối mạng, góp ý và đánh giá</h2>
+    <p>Bạn chơi được khi không có mạng. Game không kết nối tới máy chủ nào của chúng tôi, và bản Android
+      không xin quyền truy cập Internet.</p>
+    <p>Khi bạn bấm <strong>Góp ý, báo lỗi</strong>, game mở app email của bạn với thư soạn sẵn, có ghi
+      phiên bản game và máy là iOS hay Android. Bạn sửa, xoá hoặc tự bấm gửi. Chúng tôi nhận được địa chỉ
+      email và nội dung bạn gửi, chỉ dùng để trả lời và sửa lỗi. Muốn xoá thư đã gửi, bạn nhắn cho
+      chúng tôi.</p>
+    <p>Hộp mời đánh giá là của Apple hoặc Google. Đánh giá bạn viết được gửi cho họ và có thể hiện công
+      khai trên cửa hàng.</p>
+
+    <h2>7. Những gì chúng tôi không làm</h2>
+    <ul>
+      <li>Không yêu cầu đăng ký, đăng nhập, số điện thoại hay email.</li>
+      <li>Không có quảng cáo.</li>
+      <li>Không gắn công cụ thống kê, theo dõi hay báo lỗi tự động của bên thứ ba.</li>
+      <li>Không bán, không chia sẻ dữ liệu cho ai.</li>
+    </ul>
+
+    <h2>8. Trẻ em</h2>
+    <p>Trẻ em chơi được mà không cần tạo tài khoản, và game không thu thập thông tin cá nhân của các em.
+      Cửa hàng trong game chỉ mở khi người chơi tự bấm vào. Phụ huynh nên bật "Yêu cầu mua" (Ask to Buy)
+      của Apple hoặc phê duyệt mua hàng trên Google Play.</p>
+
+    <h2>9. Thay đổi chính sách</h2>
+    <p>Nếu chính sách này thay đổi, chúng tôi sẽ cập nhật trang này và ngày ở đầu trang.</p>
+
+    <h2>10. Liên hệ</h2>
+    <p>Có câu hỏi, bạn gửi về <a href="mailto:lehoha.support@gmail.com">lehoha.support@gmail.com</a>.<br>
+      Xem thêm: <a href="support.html">Hỗ trợ</a></p>
+  </article>
+
+  <article id="en" lang="en">
+    <h1>Privacy Policy</h1>
+    <p class="date"><strong class="name">That’s Mine!</strong> game · Effective 25 December 2026</p>
+
+    <p class="summary">In short: the game has no accounts, and it does not collect your data or send it
+      to us. Player names, settings and records stay on your device.</p>
+
+    <h2>1. About the game</h2>
+    <p><strong class="name">That’s Mine!</strong> is a number-finding game for two people on one phone, developed by LeHoHa. Its
+      Vietnamese name is <strong class="name">Của Tui!</strong></p>
+    <p>On this page, "we" means LeHoHa and "you" means the player.</p>
+
+    <h2>2. What is stored on your device</h2>
+    <p>The game stores the following <strong>on your device</strong>:</p>
+    <ul>
+      <li>The two player names, if you change them. Nicknames are fine.</li>
+      <li>Settings: language, paper and pen, sound, vibration, mode, board size, rule and chosen cards.</li>
+      <li>Your solo records.</li>
+      <li>Which card packs you have bought or tried.</li>
+      <li>Which tips you have seen, how many rounds you have played, the date of your first round and of
+        the last review request, so the game doesn’t keep asking.</li>
+    </ul>
+    <p>We have no server that stores any of this, and we cannot see it.</p>
+
+    <h2>3. Deleting data</h2>
+    <p>Deleting the game removes all of its data from your device. If device backup is on (iCloud, Google),
+      that backup is kept by Apple or Google according to your settings.</p>
+
+    <h2>4. Sharing results</h2>
+    <p>The result picture shows the player names and the score or time. It is drawn on your device and is
+      sent only when you tap Share and choose where it goes.</p>
+    <p>On iPhone and iPad, if you save the picture to your library, your device asks for permission to
+      <strong>add photos</strong>. The game cannot see your existing photos. It does not ask for the camera,
+      microphone, location, contacts or notifications.</p>
+
+    <h2>5. Buying cards</h2>
+    <p>Card packs are sold through Apple’s App Store or Google Play. Apple or Google handles the whole
+      payment. We never see your card, account or payment details.</p>
+    <p>The game only asks the store for prices and which packs this account owns, then saves the answer on
+      your device. To answer, your device may contact Apple or Google, under their own privacy policies:
+      <a href="https://www.apple.com/legal/privacy/">Apple</a>,
+      <a href="https://policies.google.com/privacy">Google</a>.</p>
+
+    <h2>6. Network, feedback and reviews</h2>
+    <p>You can play without an internet connection. The game never connects to any server of ours, and the
+      Android version does not request internet access.</p>
+    <p>When you tap <strong>Send feedback</strong>, the game opens your email app with a prepared message
+      that includes the game version and whether the device runs iOS or Android. You can edit or delete it, or
+      send it yourself. We receive your email address and what you write, and use them only to reply and fix
+      problems. To have a message deleted, just ask us.</p>
+    <p>The review box belongs to Apple or Google. Reviews you write go to them and may be shown publicly in
+      the store.</p>
+
+    <h2>7. What we don’t do</h2>
+    <ul>
+      <li>No sign-up, login, phone number or email required.</li>
+      <li>No ads.</li>
+      <li>No third-party analytics, tracking or automatic crash reporting tools.</li>
+      <li>We don’t sell or share data with anyone.</li>
+    </ul>
+
+    <h2>8. Children</h2>
+    <p>Children can play without an account, and the game collects no personal information from them. The
+      in-game shop opens only when a player taps it. We recommend that parents turn on Apple’s Ask to Buy or
+      Google Play purchase approval.</p>
+
+    <h2>9. Changes</h2>
+    <p>If this policy changes, we will update this page and the date at the top.</p>
+
+    <h2>10. Contact</h2>
+    <p>Questions? Email <a href="mailto:lehoha.support@gmail.com">lehoha.support@gmail.com</a>.<br>
+      See also: <a href="support.html">Support</a></p>
+  </article>
+
+  <footer>© 2026 <a href="/">LeHoHa</a> · Của Tui! · That’s Mine!</footer>
+</main>
+</body>
+</html>

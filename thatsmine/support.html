@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="icon.png">
+<title>Hỗ trợ · Của Tui!</title>
+<meta name="description" content="Hỗ trợ và câu hỏi thường gặp của game Của Tui! Support and FAQ for the That’s Mine! game.">
+<style>
+  :root {
+    --primary: #2456E6; --red: #D9362C; --ink: #22263C; --text: #3C4159; --muted: #5D637C;
+    --line: #D9E0F5; --soft: #FFF6D6; --soft-ink: #22263C; --bg: #FFFFFF; --card: #FFFFFF;
+    --grid: rgba(76, 111, 224, .13); --button-ink: #FFFFFF; --mark: #FFDF5C;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --primary: #93B8FF; --red: #FF9C90; --ink: #F3F1EA; --text: #D3D6E4; --muted: #B4B9CF;
+      --line: #343A56; --soft: #2C2F48; --soft-ink: #F3F1EA; --bg: #171A2B; --card: #1D2136;
+      --grid: rgba(169, 184, 255, .09); --button-ink: #171A2B; --mark: #FFDF5C;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; color: var(--text); background-color: var(--bg);
+    background-image: linear-gradient(var(--grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 24px 24px;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 48px; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
+  .top img { width: 56px; height: 56px; border-radius: 13px; display: block; }
+  .lang { display: flex; gap: 8px; }
+  .lang a {
+    padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--card);
+    color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600;
+  }
+  .lang a:hover { color: var(--primary); border-color: var(--primary); }
+  article {
+    background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+    padding: 28px 22px; margin-bottom: 24px;
+  }
+  h1 { color: var(--ink); font-size: 26px; line-height: 1.3; margin: 0 0 4px; text-wrap: balance; }
+  h2 { color: var(--ink); font-size: 18px; line-height: 1.4; margin: 28px 0 8px; }
+  h3 { color: var(--ink); font-size: 16px; line-height: 1.45; margin: 22px 0 4px; }
+  p { margin: 8px 0; }
+  .date { color: var(--muted); font-size: 14px; margin: 0 0 20px; }
+  .summary {
+    background: var(--soft); border-radius: 14px; padding: 14px 16px; margin: 0 0 8px;
+    color: var(--soft-ink); font-weight: 500;
+  }
+  .contact {
+    display: inline-block; margin: 8px 0 4px; padding: 11px 20px; border-radius: 999px;
+    background: var(--primary); color: var(--button-ink); text-decoration: none; font-weight: 600;
+  }
+  /* Tên game có dấu "!" nên phải tách khỏi câu: một nhát cọ vuốt qua sau chữ. */
+  .name {
+    position: relative; isolation: isolate; white-space: nowrap;
+    color: #22263C; font-weight: 700; padding: 0 .65em 0 .25em;
+  }
+  .name::before {
+    content: ""; position: absolute; z-index: -1; inset: -.2em -.14em -.24em -.12em; background: var(--mark);
+    -webkit-mask: var(--brush) center / 100% 100% no-repeat; mask: var(--brush) center / 100% 100% no-repeat;
+    --brush: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60' preserveAspectRatio='none'%3E%3Cmask id='m'%3E%3Cpath fill='%23fff' d='M3 34.0L7 18.3Q7 18.3 12 16.6Q17 14.9 22 13.1Q28 11.2 33 11.0Q38 10.7 43 11.1Q48 11.6 53 11.0Q58 10.5 64 10.4Q69 10.4 74 10.9Q79 11.5 84 11.7Q89 11.9 95 11.5Q100 11.0 105 10.4Q110 9.7 115 9.9Q120 10.1 125 9.6Q131 9.1 136 8.7Q141 8.3 146 8.5Q151 8.6 156 8.4Q162 8.3 167 7.9L172 7.6L194 7.6L191 9.9L174 12.2L188 12.2L185 14.5L178 16.8L197 16.8L194 19.0L176 21.4L192 21.4L189 23.6L173 26.0L182 26.0L179 28.2L172 30.6L197 30.6L194 32.8L174 35.2L197 35.1L194 37.4L174 39.8L188 39.7L185 42.0L177 44.4L189 44.3L186 46.6L173 49.0Q172 49.0 167 49.2Q162 49.5 156 50.0Q151 50.4 146 50.3Q141 50.2 136 50.2Q131 50.2 125 50.2Q120 50.2 115 50.3Q110 50.5 105 51.2Q100 51.9 95 52.4Q89 52.9 84 52.0Q79 51.2 74 52.0Q69 52.8 64 52.4Q58 51.9 53 52.4Q48 52.9 43 52.6Q38 52.3 33 52.4Q28 52.4 22 50.9Q17 49.4 12 47.3L7 45.2Z'/%3E%3Cpath fill='%23ddd' d='M64 46.3L178 41.8V42.9ZM80 36.9L180 32.5V33.3ZM66 48.1L180 43.5V44.5ZM87 18.0L180 13.5V14.8ZM67 22.5L180 17.8V19.2ZM108 29.4L176 25.5V27.1ZM111 25.4L181 21.6V22.7ZM75 37.3L175 33.2V34.1ZM65 41.7L177 37.5V38.3Z'/%3E%3Cpath fill='%23000' d='M172 42.7L199 40.6V42.2ZM174 33.3L190 32.0V33.2ZM174 44.3L188 43.1V44.5ZM174 14.5L188 13.0V14.9ZM174 18.8L188 17.4V19.4ZM170 26.7L190 24.7V27.2ZM175 22.5L189 21.2V22.8ZM169 34.0L199 31.8V33.2ZM171 38.2L190 36.7V37.9Z'/%3E%3C/mask%3E%3Crect width='200' height='60' mask='url(%23m)'/%3E%3C/svg%3E");
+  }
+  .o { color: var(--primary); } .x { color: var(--red); }
+  ul { padding-left: 22px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  a { color: var(--primary); }
+  footer { text-align: center; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <img src="icon.png" alt="Của Tui!">
+    <nav class="lang"><a href="#vi">Tiếng Việt</a><a href="#en" lang="en">English</a></nav>
+  </div>
+
+  <article id="vi" lang="vi">
+    <h1>Hỗ trợ</h1>
+    <p class="date">Game <strong class="name">Của Tui!</strong></p>
+
+    <p class="summary">Gặp trục trặc hay có góp ý? Xem các câu hỏi bên dưới, hoặc gửi email cho chúng
+      tôi.</p>
+
+    <p><a class="contact" href="mailto:lehoha.support@gmail.com?subject=H%E1%BB%97%20tr%E1%BB%A3%20C%E1%BB%A7a%20Tui!">Gửi email hỗ trợ</a></p>
+
+    <h2>Cách chơi</h2>
+
+    <h3>Có mấy chế độ chơi?</h3>
+    <ul>
+      <li><strong>Đối đầu</strong>: đặt máy ở giữa, mỗi người một bảng, cùng tìm một số. Ai chạm trước được
+        1 điểm. Có lá bài để phá nhau.</li>
+      <li><strong>Giành nhau</strong>: hai người chung một bảng.
+        <strong class="o">Xanh khoanh tròn O</strong>, <strong class="x">đỏ gạch chéo X</strong>. Ai vẽ
+        trước được 1 điểm.</li>
+      <li><strong>Một mình</strong>: tìm hết các số thật nhanh để phá kỷ lục.</li>
+    </ul>
+
+    <h3>Sao vẽ O hoặc X mà game không nhận?</h3>
+    <ul>
+      <li>Vẽ ngay trên con số, đừng vẽ lệch sang chỗ trống.</li>
+      <li>Vòng tròn không cần khép kín, nhưng nên ôm vừa quanh con số, đừng
+        khoanh cả đám.</li>
+      <li>X vẽ hai nét, hoặc liền một nét. Hai nét phải cắt nhau và vẽ liền tay.</li>
+      <li>Nét không ra hình gì sẽ mờ đi, không ai bị trừ điểm hay phải chờ. Bạn vẽ lại là được.</li>
+    </ul>
+
+    <h3>Tìm mãi không ra số thì sao?</h3>
+    <p>Sau 20 giây, số cần tìm sẽ tự lắc.</p>
+
+    <h3>Đổi tên người chơi, tắt tiếng, tắt rung ở đâu?</h3>
+    <p>Đổi tên: chạm vào tên ở màn hình đầu. Tắt tiếng và rung: vào <strong>Cài đặt</strong>.</p>
+
+    <h2>Mua lá bài</h2>
+
+    <h3>Game có mất phí không?</h3>
+    <p>Game miễn phí, không có quảng cáo. Cả ba chế độ, mọi luật chơi, cỡ bảng, kiểu giấy bút và 3 lá bài
+      Xáo, Che, Băng đều có sẵn. Gói <strong>Magic Tricks</strong> thêm 6 lá bài cho chế độ Đối đầu, mua một
+      lần, không thu phí hằng tháng. Hai người chơi trên máy đó đều dùng được.</p>
+
+    <h3>Đã mua mà bài vẫn khoá, hoặc vừa đổi máy?</h3>
+    <p>Kiểm tra máy đang dùng đúng tài khoản App Store hoặc Google Play đã mua. Sau đó vào
+      <strong>Cửa hàng → Khôi phục mua hàng</strong>. Bạn không phải trả tiền lại. Nếu game báo đang chờ
+      duyệt, bài sẽ tự có sau khi được duyệt.</p>
+
+    <h3>Mua trên iPhone có dùng được trên Android không?</h3>
+    <p>Không. Gói mua gắn với tài khoản của Apple hoặc Google, nên không chuyển qua lại được.</p>
+
+    <h3>Muốn hoàn tiền?</h3>
+    <p>Apple và Google xử lý việc hoàn tiền. Mua trên iPhone, iPad:
+      <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Mua trên Android: xem
+      <a href="https://support.google.com/googleplay/answer/2479637">hướng dẫn của Google Play</a>.</p>
+
+    <h2>Dữ liệu</h2>
+
+    <h3>Đổi máy có mất kỷ lục không?</h3>
+    <p>Kỷ lục chỉ nằm trên máy, chúng tôi không giữ bản nào. Nếu bạn chuyển sang máy mới bằng bản sao lưu
+      iCloud hoặc Google, kỷ lục có thể được chuyển theo.</p>
+
+    <h3>Làm sao xoá dữ liệu?</h3>
+    <p>Xoá game là xoá hết dữ liệu của game trên máy. Gói đã mua vẫn khôi phục được.</p>
+
+    <h2>Liên hệ</h2>
+    <p>Email: <a href="mailto:lehoha.support@gmail.com">lehoha.support@gmail.com</a><br>
+      Trong game: <strong>Cài đặt → Góp ý, báo lỗi</strong>.</p>
+    <p>Khi báo lỗi, bạn ghi giúp tên máy, phiên bản hệ điều hành và các bước gặp lỗi nhé.</p>
+    <p>Xem thêm: <a href="privacy.html">Chính sách quyền riêng tư</a></p>
+  </article>
+
+  <article id="en" lang="en">
+    <h1>Support</h1>
+    <p class="date"><strong class="name">That’s Mine!</strong> game</p>
+
+    <p class="summary">Need help or have feedback? Check the questions below, or email us.</p>
+
+    <p><a class="contact" href="mailto:lehoha.support@gmail.com?subject=That%E2%80%99s%20Mine!%20support">Email support</a></p>
+
+    <h2>How to play</h2>
+
+    <h3>What modes are there?</h3>
+    <ul>
+      <li><strong>Face-off</strong>: put the phone between you. Each player has a board and looks for the
+        same number. Whoever taps first gets 1 point. Use cards to mess with each other.</li>
+      <li><strong>Grab it</strong>: two players share one board.
+        <strong class="o">Blue circles with an O</strong>, <strong class="x">red crosses with an X</strong>.
+        Whoever draws first gets 1 point.</li>
+      <li><strong>Solo</strong>: find every number as fast as you can and beat your record.</li>
+    </ul>
+
+    <h3>Why isn’t my O or X recognised?</h3>
+    <ul>
+      <li>Draw right on the number, not on the empty space beside it.</li>
+      <li>A circle doesn’t have to be closed, but it should fit around one number, not
+        a whole group.</li>
+      <li>Draw an X with two strokes or in one go. The strokes must cross, one right after the other.</li>
+      <li>Unclear strokes just fade away. Nobody loses points or has to wait, so simply draw again.</li>
+    </ul>
+
+    <h3>What if we can’t find the number?</h3>
+    <p>After 20 seconds, the number starts to wiggle.</p>
+
+    <h3>Where do I change names or turn off sound and vibration?</h3>
+    <p>Names: tap a name on the home screen. Sound and vibration: open <strong>Settings</strong>.</p>
+
+    <h2>Buying cards</h2>
+
+    <h3>Is the game free?</h3>
+    <p>The game is free, with no ads. All three modes, every rule, board size and paper style, and the 3 cards
+      Mix, Hide and Freeze are included. The <strong>Magic Tricks</strong> pack adds 6 cards to Face-off mode. It
+      is a one-time purchase with no subscription, and both players on that device can use it.</p>
+
+    <h3>I bought a pack but it’s locked, or I have a new phone</h3>
+    <p>Check that the device uses the App Store or Google Play account that made the purchase. Then open
+      <strong>Shop → Restore purchase</strong>. You won’t be charged again. If the game says the purchase is
+      waiting for approval, the cards unlock once it is approved.</p>
+
+    <h3>Does a purchase on iPhone work on Android?</h3>
+    <p>No. A pack is tied to your Apple or Google account and can’t be moved between them.</p>
+
+    <h3>How do I get a refund?</h3>
+    <p>Apple and Google handle refunds. Bought on iPhone or iPad:
+      <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Bought on Android: see
+      <a href="https://support.google.com/googleplay/answer/2479637">Google Play’s guide</a>.</p>
+
+    <h2>Your data</h2>
+
+    <h3>Will I lose my records on a new phone?</h3>
+    <p>Records are kept only on your device, and we have no copy. If you set up the new phone from an iCloud or
+      Google backup, your records may come along.</p>
+
+    <h3>How do I delete my data?</h3>
+    <p>Deleting the game removes all of its data from your device. Packs you bought can still be restored.</p>
+
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:lehoha.support@gmail.com">lehoha.support@gmail.com</a><br>
+      In the game: <strong>Settings → Send feedback</strong>.</p>
+    <p>When reporting a bug, please include your phone model, OS version and the steps to reproduce it.</p>
+    <p>See also: <a href="privacy.html">Privacy Policy</a></p>
+  </article>
+
+  <footer>© 2026 <a href="/">LeHoHa</a> · Của Tui! · That’s Mine!</footer>
+</main>
+</body>
+</html>
