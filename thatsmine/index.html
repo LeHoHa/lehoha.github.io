@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<title>Của Tui! · That’s Mine!</title>
+<meta name="description" content="Game tìm số. Thấy trước là của tui! A number hunt. Spot it first, it’s yours!">
+<!-- Thẻ xem trước khi gửi link qua Messenger, Zalo, Tin nhắn... Bấm vào hình là mở trang này. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LeHoHa">
+<meta property="og:url" content="https://lehoha.github.io/thatsmine/">
+<meta property="og:title" content="Của Tui! · That’s Mine!">
+<meta property="og:description" content="Game tìm số. Thấy trước là của tui! Spot it first, it’s yours!">
+<meta property="og:image" content="https://lehoha.github.io/thatsmine/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+  // ĐIỀN KHI GAME LÊN CỬA HÀNG. Để trống thì trang ghi "sắp có" và không tự chuyển.
+  const APP_STORE_ID = '';                    // dãy số Apple ID, ví dụ '6841613238'
+  const PLAY_ID = '';                         // 'com.lehoha.biz.thatsmine' khi đã có trên Google Play
+
+  const stores = {
+    ios: APP_STORE_ID && 'https://apps.apple.com/app/id' + APP_STORE_ID,
+    android: PLAY_ID && 'https://play.google.com/store/apps/details?id=' + PLAY_ID,
+  };
+  // iPad tự xưng là máy Mac, chỉ khác là có màn hình cảm ứng.
+  const ua = navigator.userAgent;
+  const device = /android/i.test(ua) ? 'android'
+    : /iphone|ipad|ipod/i.test(ua) || (/macintosh/i.test(ua) && navigator.maxTouchPoints > 1) ? 'ios' : '';
+  // Bấm Quay lại từ cửa hàng thì ở yên trang này, không bị đẩy đi lần nữa.
+  let moved = false;
+  try { moved = sessionStorage.moved === '1'; sessionStorage.moved = '1'; } catch (e) {}
+  if (stores[device] && !moved) location.replace(stores[device]);
+</script>
+<style>
+  :root {
+    --primary: #2456E6; --red: #D9362C; --ink: #22263C; --text: #3C4159; --muted: #5D637C;
+    --line: #D9E0F5; --soft: #FFF6D6; --soft-ink: #22263C; --bg: #FFFFFF; --card: #FFFFFF;
+    --grid: rgba(76, 111, 224, .13); --button-ink: #FFFFFF; --mark: #FFDF5C;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --primary: #93B8FF; --red: #FF9C90; --ink: #F3F1EA; --text: #D3D6E4; --muted: #B4B9CF;
+      --line: #343A56; --soft: #2C2F48; --soft-ink: #F3F1EA; --bg: #171A2B; --card: #1D2136;
+      --grid: rgba(169, 184, 255, .09); --button-ink: #171A2B; --mark: #FFDF5C;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; color: var(--text); background-color: var(--bg);
+    background-image: linear-gradient(var(--grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 24px 24px;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 48px; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
+  .top img { width: 56px; height: 56px; border-radius: 13px; display: block; }
+  .lang { display: flex; gap: 8px; }
+  .lang a {
+    padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--card);
+    color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600;
+  }
+  .lang a:hover { color: var(--primary); border-color: var(--primary); }
+  article {
+    background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+    padding: 28px 22px; margin-bottom: 24px;
+  }
+  h1 { color: var(--ink); font-size: 26px; line-height: 1.3; margin: 0 0 4px; text-wrap: balance; }
+  h2 { color: var(--ink); font-size: 18px; line-height: 1.4; margin: 28px 0 8px; }
+  h3 { color: var(--ink); font-size: 16px; line-height: 1.45; margin: 22px 0 4px; }
+  p { margin: 8px 0; }
+  .date { color: var(--muted); font-size: 14px; margin: 0 0 20px; }
+  .summary {
+    background: var(--soft); border-radius: 14px; padding: 14px 16px; margin: 0 0 8px;
+    color: var(--soft-ink); font-weight: 500;
+  }
+  .contact {
+    display: inline-block; margin: 8px 0 4px; padding: 11px 20px; border-radius: 999px;
+    background: var(--primary); color: var(--button-ink); text-decoration: none; font-weight: 600;
+  }
+  /* Tên game có dấu "!" nên phải tách khỏi câu: một nhát cọ vuốt qua sau chữ. */
+  .name {
+    position: relative; isolation: isolate; white-space: nowrap;
+    color: #22263C; font-weight: 700; padding: 0 .65em 0 .25em;
+  }
+  .name::before {
+    content: ""; position: absolute; z-index: -1; inset: -.2em -.14em -.24em -.12em; background: var(--mark);
+    -webkit-mask: var(--brush) center / 100% 100% no-repeat; mask: var(--brush) center / 100% 100% no-repeat;
+    --brush: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60' preserveAspectRatio='none'%3E%3Cmask id='m'%3E%3Cpath fill='%23fff' d='M3 34.0L7 18.3Q7 18.3 12 16.6Q17 14.9 22 13.1Q28 11.2 33 11.0Q38 10.7 43 11.1Q48 11.6 53 11.0Q58 10.5 64 10.4Q69 10.4 74 10.9Q79 11.5 84 11.7Q89 11.9 95 11.5Q100 11.0 105 10.4Q110 9.7 115 9.9Q120 10.1 125 9.6Q131 9.1 136 8.7Q141 8.3 146 8.5Q151 8.6 156 8.4Q162 8.3 167 7.9L172 7.6L194 7.6L191 9.9L174 12.2L188 12.2L185 14.5L178 16.8L197 16.8L194 19.0L176 21.4L192 21.4L189 23.6L173 26.0L182 26.0L179 28.2L172 30.6L197 30.6L194 32.8L174 35.2L197 35.1L194 37.4L174 39.8L188 39.7L185 42.0L177 44.4L189 44.3L186 46.6L173 49.0Q172 49.0 167 49.2Q162 49.5 156 50.0Q151 50.4 146 50.3Q141 50.2 136 50.2Q131 50.2 125 50.2Q120 50.2 115 50.3Q110 50.5 105 51.2Q100 51.9 95 52.4Q89 52.9 84 52.0Q79 51.2 74 52.0Q69 52.8 64 52.4Q58 51.9 53 52.4Q48 52.9 43 52.6Q38 52.3 33 52.4Q28 52.4 22 50.9Q17 49.4 12 47.3L7 45.2Z'/%3E%3Cpath fill='%23ddd' d='M64 46.3L178 41.8V42.9ZM80 36.9L180 32.5V33.3ZM66 48.1L180 43.5V44.5ZM87 18.0L180 13.5V14.8ZM67 22.5L180 17.8V19.2ZM108 29.4L176 25.5V27.1ZM111 25.4L181 21.6V22.7ZM75 37.3L175 33.2V34.1ZM65 41.7L177 37.5V38.3Z'/%3E%3Cpath fill='%23000' d='M172 42.7L199 40.6V42.2ZM174 33.3L190 32.0V33.2ZM174 44.3L188 43.1V44.5ZM174 14.5L188 13.0V14.9ZM174 18.8L188 17.4V19.4ZM170 26.7L190 24.7V27.2ZM175 22.5L189 21.2V22.8ZM169 34.0L199 31.8V33.2ZM171 38.2L190 36.7V37.9Z'/%3E%3C/mask%3E%3Crect width='200' height='60' mask='url(%23m)'/%3E%3C/svg%3E");
+  }
+  .o { color: var(--primary); } .x { color: var(--red); }
+  ul { padding-left: 22px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  a { color: var(--primary); }
+  article[lang] { scroll-margin-top: 140px; }
+  .hero { text-align: center; padding: 34px 22px 30px; }
+  .hero > img { width: 132px; height: 132px; border-radius: 30px; display: block; margin: 0 auto 22px; box-shadow: 0 10px 26px rgba(20, 30, 80, .22); }
+  .hero h1 { font-size: 34px; }
+  .lead { font-size: 19px; line-height: 1.5; color: var(--ink); margin: 12px auto 4px; max-width: 30em; text-wrap: balance; }
+  .stores { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 22px 0 6px; }
+  .stores a, .stores span { padding: 12px 22px; border-radius: 999px; font-weight: 600; }
+  .stores a { background: var(--primary); color: var(--button-ink); text-decoration: none; }
+  .stores span { background: var(--soft); color: var(--soft-ink); }
+  .shots { display: flex; gap: 14px; justify-content: center; margin: 28px auto 0; }
+  .shots img { width: 31%; max-width: 200px; height: auto; border-radius: 16px; border: 1px solid var(--line); display: block; }
+  .more { margin: 26px 0 0; } .more a { margin: 0 10px; white-space: nowrap; }
+  /* Có JavaScript thì chỉ hiện một ngôn ngữ, bấm nút để đổi. */
+  .one article[lang]:not(.on) { display: none; }
+  .lang a.on { background: var(--ink); border-color: var(--ink); color: var(--card); }
+  footer { text-align: center; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <a href="../" style="font-weight:700;text-decoration:none">LeHoHa</a>
+    <nav class="lang"><a href="#vi">Tiếng Việt</a><a href="#en">English</a></nav>
+  </div>
+
+  <article id="vi" lang="vi" class="hero">
+    <img src="icon.png" alt="">
+    <h1><span class="name">Của Tui!</span></h1>
+    <p class="lead">Game tìm số trên một chiếc điện thoại. Thấy trước là của tui!</p>
+    <div class="stores" data-soon="sắp có"><span>App Store: sắp có</span></div>
+    <div class="shots">
+      <img src="shot-vi-1.jpg" width="400" height="869" alt="Đối đầu">
+      <img src="shot-vi-2.jpg" width="400" height="869" alt="Giành nhau">
+      <img src="shot-vi-3.jpg" width="400" height="869" alt="Một mình">
+    </div>
+    <ul style="text-align:left;max-width:34em;margin:26px auto 0"><li><strong>Giành nhau</strong>: hai người chung một bảng, xanh khoanh O, đỏ gạch X.</li><li><strong>Đối đầu</strong>: ngồi đối diện, mỗi người một bảng, có lá bài để phá nhau.</li><li><strong>Một mình</strong>: tìm hết các số thật nhanh để phá kỷ lục.</li></ul>
+    <p class="more"><a href="support.html#vi">Hỗ trợ</a> <a href="privacy.html#vi">Quyền riêng tư</a></p>
+  </article>
+
+  <article id="en" lang="en" class="hero">
+    <img src="icon.png" alt="">
+    <h1><span class="name">That’s Mine!</span></h1>
+    <p class="lead">A number hunt on one phone. Spot it first, it’s yours!</p>
+    <div class="stores" data-soon="coming soon"><span>App Store: coming soon</span></div>
+    <div class="shots">
+      <img src="shot-en-1.jpg" width="400" height="869" alt="Face-off">
+      <img src="shot-en-2.jpg" width="400" height="869" alt="Grab it">
+      <img src="shot-en-3.jpg" width="400" height="869" alt="Solo">
+    </div>
+    <ul style="text-align:left;max-width:34em;margin:26px auto 0"><li><strong>Grab it</strong>: two players share one board. Blue circles, red crosses out.</li><li><strong>Face-off</strong>: sit face to face with a board each, and play cards to cause trouble.</li><li><strong>Solo</strong>: find every number as fast as you can and beat your record.</li></ul>
+    <p class="more"><a href="support.html#en">Help</a> <a href="privacy.html#en">Privacy policy</a></p>
+  </article>
+
+  <footer>© 2026 LeHoHa · <a href="mailto:lehoha.support@gmail.com">lehoha.support@gmail.com</a></footer>
+</main>
+<script>
+  document.body.classList.add('one');
+  const names = { ios: 'App Store', android: 'Google Play' };
+  for (const box of document.querySelectorAll('.stores')) {
+    const ready = Object.keys(names).filter((k) => stores[k]);
+    if (ready.length) box.replaceChildren(...ready.map((k) => Object.assign(document.createElement('a'), { href: stores[k], textContent: names[k] })));
+  }
+  function show() {
+    const asked = location.hash.slice(1);
+    const lang = asked === 'vi' || asked === 'en' ? asked : /^vi/i.test(navigator.language) ? 'vi' : 'en';
+    document.documentElement.lang = lang;
+    for (const a of document.querySelectorAll('article[lang]')) a.classList.toggle('on', a.id === lang);
+    for (const a of document.querySelectorAll('.lang a')) a.classList.toggle('on', a.hash === '#' + lang);
+  }
+  addEventListener('hashchange', show);
+  show();
+</script>
+</body>
+</html>
